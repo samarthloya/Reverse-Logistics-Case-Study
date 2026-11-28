@@ -47,15 +47,13 @@ In thin-margin automotive job-work coating (₹1.50/part forward margin vs. ₹8
 4. **Phase 4 — Financial Sensitivity & *Kreislaufwirtschaft* Scorecard (`04_Financial_Circularity`):**
    * Built a 10-scenario rejection sensitivity model (1.0%–11.0%) pinpointing the **7.4% break-even threshold** and **10.0% scrap cliff**.
    * Quantified Material Recovery Rate (90.0%), virgin steel saved (3.63 tonnes/year), and net LCA $\text{CO}_2\text{e}$ abatement (6.68 tonnes/year).
-5. **Phase 5 — Executive Synthesis:**
-   * Packaged all operational maps, scheduling SOPs, financial sensitivity tables, and circularity metrics into a structured case study report aligned with German *Wirtschaftsingenieurwesen* standards.
 
 ---
 
 ## How to Reuse the Excel Model for Other Components
 
 The workbook is fully formula-linked. To evaluate a different automotive component:
-1. Open `Reverse_Logistics_BottomCase_Phase1_to_4.xlsx` and edit only the **blue input cells** in Tab `01_Baseline`.
+1. Open `Reverse_Logistics_Analysis.xlsx` and edit only the **blue input cells** in Tab `01_Baseline`.
 2. If switching substrate material (e.g., from steel to die-cast aluminum), update the LCA emission factor in `04_Financial_Circularity` (cell `B31`).
 3. Verify PT slack feasibility in `03_Scheduling` (cell `B16`).
 
